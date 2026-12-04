@@ -1,0 +1,373 @@
+
+.settings-main {
+  max-width: 1000px;
+}
+
+.settings-heading {
+  margin-bottom: 25px;
+}
+
+.settings-heading h1 {
+  margin: 0 0 7px;
+  color: #28243a;
+}
+
+.settings-heading p {
+  margin: 0;
+  color: #817c90;
+  font-size: 14px;
+}
+
+.settings-loading {
+  color: #817c90;
+  padding: 20px 0;
+}
+
+.settings-card {
+  margin-bottom: 22px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #eeeaf5;
+  border-radius: 13px;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.settings-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 23px;
+}
+
+.settings-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #f0eaff;
+  color: #8054df;
+}
+
+.settings-card-heading h2 {
+  margin: 0 0 5px;
+  color: #302b43;
+  font-size: 17px;
+}
+
+.settings-card-heading p {
+  margin: 0;
+  color: #898397;
+  font-size: 13px;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  max-width: 650px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.settings-field label {
+  color: #40394f;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.settings-field input,
+.settings-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e5e0ef;
+  border-radius: 8px;
+  outline: none;
+  color: #302b43;
+  background: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.settings-field input:focus,
+.settings-field textarea:focus {
+  border-color: #8054df;
+}
+
+.settings-field input:disabled {
+  background: #f7f6fa;
+  color: #898397;
+  cursor: not-allowed;
+}
+
+.settings-field textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.settings-field small {
+  color: #928ba0;
+  font-size: 11px;
+}
+
+.settings-primary-button,
+.settings-logout-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: fit-content;
+  padding: 11px 17px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.settings-primary-button {
+  background: #8054df;
+  color: #fff;
+}
+
+.settings-primary-button:hover:not(:disabled) {
+  background: #693bc4;
+}
+
+.settings-primary-button:disabled,
+.settings-logout-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.settings-error,
+.settings-success {
+  margin: 0;
+  font-size: 13px;
+}
+
+.settings-error {
+  color: #d13b4b;
+}
+
+.settings-success {
+  color: #198754;
+}
+
+.settings-privacy-content {
+  max-width: 700px;
+}
+
+.settings-privacy-content h3 {
+  margin: 18px 0 7px;
+  color: #40394f;
+  font-size: 14px;
+}
+
+.settings-privacy-content h3:first-child {
+  margin-top: 0;
+}
+
+.settings-privacy-content p {
+  margin: 0;
+  color: #817c90;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.settings-logout-card {
+  border-color: #f0e2e5;
+}
+
+.settings-logout-icon {
+  background: #fff0f1;
+  color: #d34c5b;
+}
+
+.settings-logout-button {
+  background: #fff0f1;
+  color: #c83e4e;
+}
+
+.settings-logout-button:hover:not(:disabled) {
+  background: #ffe1e5;
+}
+
+/* Appearance / Theme Settings */
+
+.settings-theme-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.settings-theme-row h3 {
+  margin: 0 0 5px;
+  color: #40394f;
+  font-size: 14px;
+}
+
+.settings-theme-row p {
+  margin: 0;
+  color: #817c90;
+  font-size: 13px;
+}
+
+.settings-theme-toggle {
+  position: relative;
+  width: 52px;
+  height: 28px;
+  flex-shrink: 0;
+  padding: 0;
+  border: none;
+  border-radius: 30px;
+  background: #d8d3e2;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.settings-theme-toggle span {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.25s ease;
+}
+
+.settings-theme-toggle.active {
+  background: #8054df;
+}
+
+.settings-theme-toggle.active span {
+  transform: translateX(24px);
+}
+
+/* Global Dark Theme */
+
+body.dark-theme {
+  background: #100d18;
+  color: #ffffff;
+}
+
+body.dark-theme .settings-main {
+  color: #ffffff;
+}
+
+body.dark-theme .settings-heading h1,
+body.dark-theme .settings-card-heading h2,
+body.dark-theme .settings-field label,
+body.dark-theme .settings-privacy-content h3,
+body.dark-theme .settings-theme-row h3 {
+  color: #ffffff;
+}
+
+body.dark-theme .settings-heading p,
+body.dark-theme .settings-card-heading p,
+body.dark-theme .settings-loading,
+body.dark-theme .settings-field small,
+body.dark-theme .settings-privacy-content p,
+body.dark-theme .settings-theme-row p {
+  color: #c2b9d3;
+}
+
+body.dark-theme .settings-card {
+  background: #1b1628;
+  border-color: #382650;
+}
+
+body.dark-theme .settings-icon {
+  background: #352052;
+  color: #b994ff;
+}
+
+body.dark-theme .settings-field input,
+body.dark-theme .settings-field textarea {
+  background: #120e1d;
+  border-color: #493265;
+  color: #ffffff;
+}
+
+body.dark-theme .settings-field input::placeholder,
+body.dark-theme .settings-field textarea::placeholder {
+  color: #a69ab9;
+}
+
+body.dark-theme .settings-field input:disabled {
+  background: #211a30;
+  color: #b9adc9;
+}
+
+body.dark-theme .settings-field input:focus,
+body.dark-theme .settings-field textarea:focus {
+  border-color: #a276ff;
+}
+
+body.dark-theme .settings-primary-button {
+  background: #8054df;
+  color: #ffffff;
+}
+
+body.dark-theme .settings-primary-button:hover:not(:disabled) {
+  background: #986df0;
+}
+
+body.dark-theme .settings-logout-card {
+  border-color: #553044;
+}
+
+body.dark-theme .settings-logout-icon {
+  background: #40202f;
+  color: #ff8c9b;
+}
+
+body.dark-theme .settings-logout-button {
+  background: #40202f;
+  color: #ff9aa8;
+}
+
+body.dark-theme .settings-logout-button:hover:not(:disabled) {
+  background: #57283c;
+}
+
+body.dark-theme .settings-error {
+  color: #ff8999;
+}
+
+body.dark-theme .settings-success {
+  color: #6ee7a2;
+}
+
+@media (max-width: 600px) {
+  .settings-card {
+    padding: 18px;
+  }
+
+  .settings-card-heading {
+    gap: 11px;
+  }
+
+  .settings-card-heading h2 {
+    font-size: 15px;
+  }
+
+  .settings-card-heading p {
+    font-size: 12px;
+  }
+
+  .settings-primary-button,
+  .settings-logout-button {
+    width: 100%;
+  }
+}

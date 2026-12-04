@@ -1,0 +1,619 @@
+/* =====================================
+   PROFILE PAGE  ·  Neo / futuristic
+   Uses the theme tokens from dashboard.css
+   (light + dark handled by the tokens)
+===================================== */
+
+.profile-main {
+  /* local accent palette (rgb triplets so we can set alpha) */
+  --neo-violet: 139, 92, 246;
+  --neo-cyan: 34, 211, 238;
+  --neo-pink: 232, 121, 249;
+
+  --avatar: 140px;
+  --pad-x: 48px;
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  animation: profile-rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* ambient glow behind the whole page */
+.profile-main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(620px 380px at 92% 0%, rgba(var(--neo-violet), 0.2), transparent 70%),
+    radial-gradient(520px 360px at 0% 55%, rgba(var(--neo-cyan), 0.1), transparent 70%),
+    radial-gradient(520px 320px at 70% 100%, rgba(var(--neo-pink), 0.1), transparent 70%);
+}
+
+.profile-heading {
+  margin-bottom: 28px;
+}
+
+.profile-heading h1 {
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+  color: var(--ink);
+  background: linear-gradient(90deg, var(--ink) 20%, var(--accent-ink) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.profile-heading p {
+  color: var(--ink-3);
+}
+
+/* =====================================
+   CARD  (full width, gradient border)
+===================================== */
+
+.profile-card {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  overflow: hidden;
+  border-radius: 28px;
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(700px 320px at 100% 100%, rgba(var(--neo-cyan), 0.07), transparent 70%),
+    radial-gradient(600px 300px at 0% 100%, rgba(var(--neo-violet), 0.08), transparent 70%),
+    var(--glass);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  backdrop-filter: blur(22px) saturate(140%);
+  box-shadow: var(--card-shadow), 0 30px 80px -40px rgba(var(--neo-violet), 0.55);
+}
+
+/* neon gradient hairline border */
+.profile-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    135deg,
+    rgba(var(--neo-violet), 0.9),
+    rgba(var(--neo-cyan), 0.55) 35%,
+    transparent 60%,
+    rgba(var(--neo-pink), 0.65)
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+
+/* =====================================
+   COVER  (animated aurora + HUD grid)
+===================================== */
+
+.profile-cover {
+  height: clamp(170px, 24vh, 250px);
+  position: relative;
+  background:
+    radial-gradient(420px 220px at 85% 0%, rgba(255, 255, 255, 0.28), transparent 70%),
+    radial-gradient(520px 260px at 8% 115%, rgba(var(--neo-pink), 0.65), transparent 70%),
+    radial-gradient(380px 200px at 55% 125%, rgba(var(--neo-cyan), 0.5), transparent 70%),
+    linear-gradient(120deg, #4c1d95 0%, #6d28d9 35%, #8b5cf6 65%, #6366f1 100%);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 220% 220%;
+  animation: profile-aurora 14s ease-in-out infinite alternate;
+  border-bottom: 1px solid rgba(var(--neo-cyan), 0.45);
+  box-shadow: 0 1px 28px -4px rgba(var(--neo-cyan), 0.55);
+}
+
+/* HUD grid, fading out downwards */
+.profile-cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 32px 32px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 35%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 35%, transparent 100%);
+  pointer-events: none;
+}
+
+/* light sweep */
+.profile-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+      100deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.24) 50%,
+      transparent 100%
+    )
+    no-repeat;
+  background-size: 35% 100%;
+  background-position: -50% 0;
+  animation: profile-sweep 7s ease-in-out infinite;
+}
+
+/* =====================================
+   AVATAR  (rotating neon ring)
+===================================== */
+
+.profile-avatar-wrapper {
+  position: absolute;
+  z-index: 2;
+  left: var(--pad-x);
+  bottom: calc(var(--avatar) / -2);
+  width: var(--avatar);
+  height: var(--avatar);
+  border-radius: 50%;
+  background: var(--solid);
+  border: 5px solid var(--solid);
+  box-shadow:
+    0 0 0 2px rgba(var(--neo-violet), 0.35),
+    0 18px 44px -10px rgba(var(--neo-violet), 0.75),
+    0 0 50px -6px rgba(var(--neo-cyan), 0.35);
+}
+
+.profile-avatar-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: -9px;
+  z-index: -1;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    rgb(var(--neo-cyan)),
+    rgb(var(--neo-violet)),
+    rgb(var(--neo-pink)),
+    rgb(var(--neo-cyan))
+  );
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
+  animation: profile-spin 8s linear infinite;
+}
+
+.profile-avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.profile-default-avatar {
+  width: 100%;
+  height: 100%;
+  color: var(--ink-3);
+}
+
+.profile-camera-button {
+  position: absolute;
+  right: 2px;
+  bottom: 6px;
+  background: var(--accent-grad);
+  color: var(--on-accent);
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 3px solid var(--solid);
+  box-shadow: var(--glow);
+  transition: box-shadow 0.2s ease, filter 0.2s ease, transform 0.2s ease;
+}
+
+.profile-camera-button:hover {
+  box-shadow: var(--glow-strong);
+  filter: brightness(1.1);
+  transform: scale(1.1) rotate(-6deg);
+}
+
+/* =====================================
+   FORM  (two-column on desktop)
+===================================== */
+
+.profile-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 28px;
+  row-gap: 24px;
+  padding: 28px var(--pad-x) 44px;
+}
+
+.profile-form > * {
+  min-width: 0;
+}
+
+/* email sits beside the avatar */
+.profile-email {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-height: 58px;
+  margin: 0 0 14px calc(var(--avatar) + var(--pad-x) + 24px);
+}
+
+.profile-email strong {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.profile-email span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-3);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.profile-email span::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgb(var(--neo-cyan));
+  box-shadow: 0 0 10px 2px rgba(var(--neo-cyan), 0.7);
+  animation: profile-pulse 2.4s ease-in-out infinite;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  gap: 9px;
+}
+
+/* bio takes the full row */
+.profile-field:has(textarea) {
+  grid-column: 1 / -1;
+}
+
+.profile-field label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  transition: color 0.2s ease;
+}
+
+.profile-field:focus-within label {
+  color: var(--accent-ink);
+}
+
+.profile-field input,
+.profile-field textarea {
+  width: 100%;
+  padding: 15px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  outline: none;
+  font-size: 15px;
+  font-family: inherit;
+  color: var(--ink);
+  background: var(--field-solid);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: border-color 0.2s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.profile-field input:hover,
+.profile-field textarea:hover {
+  border-color: var(--line-strong);
+}
+
+.profile-field input::placeholder,
+.profile-field textarea::placeholder {
+  color: var(--ink-3);
+}
+
+.profile-field input:focus,
+.profile-field textarea:focus {
+  border-color: var(--accent);
+  box-shadow: var(--ring), 0 0 36px -8px rgba(var(--neo-violet), 0.6);
+}
+
+.profile-field textarea {
+  min-height: 140px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.profile-field small {
+  text-align: right;
+  color: var(--ink-3);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+/* =====================================
+   SAVE BUTTON
+===================================== */
+
+.profile-save-button {
+  position: relative;
+  overflow: hidden;
+  grid-column: 1 / -1;
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 200px;
+  background: var(--accent-grad);
+  color: var(--on-accent);
+  border: none;
+  padding: 15px 30px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.01em;
+  box-shadow: var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: box-shadow 0.25s ease, transform 0.2s ease, filter 0.2s ease;
+}
+
+/* shimmer on hover */
+.profile-save-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.35) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 0.7s ease;
+  pointer-events: none;
+}
+
+.profile-save-button:hover:not(:disabled) {
+  box-shadow: var(--glow-strong), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transform: translateY(-2px);
+  filter: brightness(1.07);
+}
+
+.profile-save-button:hover:not(:disabled)::after {
+  transform: translateX(120%);
+}
+
+.profile-save-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.profile-save-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   MESSAGES + LOADING
+===================================== */
+
+.profile-message {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 13px 18px;
+  border-radius: 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--tint);
+  color: var(--accent-ink);
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 0 28px -12px rgba(var(--neo-violet), 0.7);
+}
+
+.profile-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: calc(var(--avatar) / 2 + 28px) var(--pad-x) 36px;
+}
+
+.profile-summary .profile-email {
+  margin: 0;
+  min-height: 0;
+}
+
+.profile-summary-username {
+  margin: -10px 0 0;
+  color: var(--accent-ink);
+}
+
+.profile-summary-bio {
+  max-width: 720px;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.profile-cancel-button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 12px 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  color: var(--ink-2);
+  background: var(--glass-strong);
+  font: inherit;
+  font-weight: 600;
+}
+
+.profile-cancel-button:hover:not(:disabled) {
+  background: var(--tint);
+}
+
+.profile-posts-section {
+  margin-top: 40px;
+}
+
+.profile-posts-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.profile-posts-heading h2 {
+  color: var(--ink);
+  font-size: 24px;
+}
+
+.profile-posts-heading span,
+.profile-posts-status {
+  color: var(--ink-3);
+}
+
+.profile-no-posts {
+  padding: 42px 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--glass);
+  text-align: center;
+  color: var(--ink-3);
+}
+
+.profile-no-posts svg {
+  color: var(--accent-ink);
+}
+
+.profile-no-posts h3 {
+  margin: 12px 0 6px;
+  color: var(--ink);
+}
+
+.profile-no-posts p {
+  margin: 0;
+}
+
+.profile-loading {
+  padding: 80px 40px;
+  text-align: center;
+  color: var(--ink-3);
+  letter-spacing: 0.08em;
+  animation: profile-pulse 1.6s ease-in-out infinite;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes profile-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes profile-aurora {
+  from {
+    background-position: 0 0, 0 0, 0 0, 0% 50%;
+  }
+  to {
+    background-position: 0 0, 0 0, 0 0, 100% 50%;
+  }
+}
+
+@keyframes profile-sweep {
+  0%,
+  15% {
+    background-position: -50% 0;
+  }
+  70%,
+  100% {
+    background-position: 150% 0;
+  }
+}
+
+@keyframes profile-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes profile-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-main,
+  .profile-cover,
+  .profile-cover::before,
+  .profile-avatar-wrapper::before,
+  .profile-email span::before,
+  .profile-loading {
+    animation: none;
+  }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+  .profile-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-main {
+    --avatar: 108px;
+    --pad-x: 20px;
+  }
+
+  .profile-card {
+    border-radius: 22px;
+  }
+
+  .profile-form {
+    padding: calc(var(--avatar) / 2 + 22px) var(--pad-x) 28px;
+    row-gap: 20px;
+  }
+
+  .profile-email {
+    margin-left: 0;
+    min-height: 0;
+  }
+
+  .profile-summary {
+    padding: calc(var(--avatar) / 2 + 22px) var(--pad-x) 28px;
+  }
+
+  .profile-save-button {
+    justify-self: stretch;
+  }
+
+  .profile-summary .profile-save-button {
+    width: 100%;
+  }
+}

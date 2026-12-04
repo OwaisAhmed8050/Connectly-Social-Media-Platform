@@ -1,0 +1,339 @@
+
+.search-page {
+  max-width: 1100px;
+}
+
+.search-heading h1 {
+  margin-bottom: 6px;
+  color: #29213a;
+}
+
+.search-heading p {
+  color: #77717f;
+  margin-bottom: 25px;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: white;
+  border: 1px solid #e6def3;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  color: #8054d6;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: transparent;
+}
+
+.search-form button {
+  border: none;
+  background: #7042c5;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-form button:hover {
+  background: #5930a5;
+}
+
+.search-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.search-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e8e1f0;
+  padding-bottom: 12px;
+}
+
+.search-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #696273;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.search-tabs button.active {
+  background: #efe8fc;
+  color: #7042c5;
+}
+
+.search-empty {
+  text-align: center;
+  padding: 65px 20px;
+  color: #8a8196;
+}
+
+.search-empty svg {
+  color: #a18acb;
+}
+
+.search-empty h3 {
+  color: #40364f;
+  margin: 15px 0 7px;
+}
+
+.search-status {
+  color: #7042c5;
+  padding: 20px 0;
+}
+
+.search-section {
+  margin-bottom: 30px;
+}
+
+.search-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 19px;
+  color: #30273e;
+  margin-bottom: 15px;
+}
+
+.search-section h2 svg {
+  color: #7042c5;
+}
+
+.search-no-results {
+  padding: 18px;
+  color: #88818f;
+  background: white;
+  border-radius: 10px;
+}
+
+.search-people-list,
+.search-post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.search-person-card,
+.search-post-card {
+  background: white;
+  border: 1px solid #eee9f5;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.search-person-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.search-person-avatar {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #eee6fc;
+  color: #7042c5;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.search-person-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.search-person-info h3 {
+  font-size: 15px;
+  color: #30273e;
+  margin: 0 0 3px;
+}
+
+.search-person-info span {
+  color: #8054d6;
+  font-size: 13px;
+}
+
+.search-person-info p {
+  color: #77717f;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.search-post-author {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.search-post-author strong {
+  color: #40364f;
+}
+
+.search-post-author span {
+  color: #99919f;
+  font-size: 12px;
+}
+
+.search-post-card > p {
+  color: #494252;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.search-post-image {
+  display: block;
+  width: 100%;
+  max-height: 450px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #f5f3fa;
+}
+
+@media (max-width: 600px) {
+  .search-form {
+    gap: 8px;
+  }
+
+  .search-form button {
+    padding: 9px 12px;
+  }
+
+  .search-person-card {
+    padding: 12px;
+  }
+
+  .search-tabs {
+    gap: 3px;
+  }
+
+  .search-tabs button {
+    padding: 8px 11px;
+  }
+}
+
+/* =====================================
+   CONNECTLY DARK MODE - SEARCH
+===================================== */
+
+body.dark-theme .search-heading h1,
+body.dark-theme .search-section h2,
+body.dark-theme .search-empty h3,
+body.dark-theme .search-person-info h3 {
+  color: #ffffff;
+}
+
+body.dark-theme .search-heading p,
+body.dark-theme .search-person-info p {
+  color: #b9b1ca;
+}
+
+body.dark-theme .search-form,
+body.dark-theme .search-person-card,
+body.dark-theme .search-post-card,
+body.dark-theme .search-no-results {
+  background: #1d172b;
+  border-color: #403052;
+}
+
+body.dark-theme .search-form {
+  color: #b99aff;
+}
+
+body.dark-theme .search-form input {
+  color: #ffffff;
+}
+
+body.dark-theme .search-form input::placeholder {
+  color: #a69bb8;
+}
+
+body.dark-theme .search-form button {
+  background: #8054df;
+  color: #ffffff;
+}
+
+body.dark-theme .search-form button:hover {
+  background: #956de9;
+}
+
+body.dark-theme .search-tabs {
+  border-bottom-color: #403052;
+}
+
+body.dark-theme .search-tabs button {
+  color: #c2b8d2;
+}
+
+body.dark-theme .search-tabs button.active {
+  background: #302044;
+  color: #d3baff;
+}
+
+body.dark-theme .search-empty,
+body.dark-theme .search-status {
+  color: #b9b1ca;
+}
+
+body.dark-theme .search-empty svg,
+body.dark-theme .search-section h2 svg {
+  color: #b99aff;
+}
+
+body.dark-theme .search-section h2 {
+  color: #ffffff;
+}
+
+body.dark-theme .search-no-results {
+  color: #b9b1ca;
+}
+
+body.dark-theme .search-person-avatar {
+  background: #302044;
+  color: #d3baff;
+}
+
+body.dark-theme .search-person-info span {
+  color: #c5aaff;
+}
+
+body.dark-theme .search-post-author strong {
+  color: #ffffff;
+}
+
+body.dark-theme .search-post-author span {
+  color: #a69bb8;
+}
+
+body.dark-theme .search-post-card > p {
+  color: #e5dfee;
+}
+
+body.dark-theme .search-post-image {
+  background: #100d18;
+}

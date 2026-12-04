@@ -1,0 +1,340 @@
+
+.user-profile-main {
+  min-width: 0;
+}
+
+.user-profile-container {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 28px 30px 50px;
+}
+
+.user-profile-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #7042c5;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.user-profile-back:hover {
+  color: #4f299b;
+}
+
+.public-profile-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #eee9f7;
+  box-shadow: 0 3px 15px rgba(40, 20, 70, 0.05);
+}
+
+.public-profile-cover {
+  height: 165px;
+  background: linear-gradient(120deg, #7042c5, #a98be7);
+}
+
+.public-profile-details {
+  padding: 0 30px 28px;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.public-profile-avatar {
+  width: 112px;
+  height: 112px;
+  min-width: 112px;
+  margin-top: -45px;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: #eee7fa;
+  color: #7042c5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.public-profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.public-profile-info {
+  padding-top: 17px;
+  min-width: 0;
+  flex: 1;
+}
+
+.public-profile-info h1 {
+  color: #252033;
+  font-size: 25px;
+  margin: 0 0 5px;
+  overflow-wrap: anywhere;
+}
+
+.public-profile-username {
+  color: #806a9e;
+  font-size: 14px;
+  margin: 0 0 13px;
+}
+
+.public-profile-bio {
+  color: #514b5d;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.public-profile-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 17px;
+  color: #777080;
+  font-size: 13px;
+}
+
+.public-profile-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.public-profile-friend-action {
+  margin-top: 20px;
+}
+
+.friend-action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 9px 17px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.friend-action-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.add-friend-button,
+.accept-button {
+  background: #7042c5;
+  color: #fff;
+}
+
+.add-friend-button:hover,
+.accept-button:hover {
+  background: #5930a5;
+}
+
+.pending-button {
+  background: #f0eaff;
+  color: #7042c5;
+}
+
+.pending-button:hover {
+  background: #e3d7ff;
+}
+
+.friends-button {
+  background: #e9f7ef;
+  color: #23834c;
+}
+
+.friends-button:hover {
+  background: #d9f0e2;
+}
+
+.decline-button {
+  background: #fff0f0;
+  color: #d33b47;
+}
+
+.decline-button:hover {
+  background: #ffe0e0;
+}
+
+.friend-request-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.friend-action-message {
+  color: #6b568a;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.public-posts-section {
+  margin-top: 30px;
+}
+
+.public-posts-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+
+.public-posts-heading h2 {
+  color: #292238;
+  font-size: 21px;
+  margin: 0;
+}
+
+.public-posts-heading span {
+  color: #81778f;
+  font-size: 13px;
+}
+
+.public-posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.public-post-card {
+  background: #fff;
+  border: 1px solid #eee9f7;
+  border-radius: 13px;
+  padding: 20px;
+  box-shadow: 0 3px 12px rgba(40, 20, 70, 0.04);
+}
+
+.public-post-header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 15px;
+}
+
+.public-post-avatar {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.public-post-avatar-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee7fa;
+  color: #7042c5;
+}
+
+.public-post-header h3 {
+  color: #292238;
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+
+.public-post-header span {
+  color: #91899b;
+  font-size: 12px;
+}
+
+.public-post-content {
+  color: #40394b;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0 0 15px;
+}
+
+.public-post-image {
+  width: 100%;
+  max-height: 550px;
+  object-fit: contain;
+  display: block;
+  border-radius: 10px;
+  background: #f7f5fa;
+}
+
+.public-no-posts,
+.user-profile-message {
+  background: #fff;
+  border: 1px solid #eee9f7;
+  border-radius: 13px;
+  padding: 45px 20px;
+  text-align: center;
+  color: #81778f;
+}
+
+.public-no-posts svg {
+  color: #9b7bd6;
+  margin-bottom: 12px;
+}
+
+.public-no-posts h3 {
+  color: #30283d;
+  margin: 0 0 8px;
+}
+
+.public-no-posts p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.user-profile-error {
+  color: #c0392b;
+}
+
+@media (max-width: 650px) {
+  .user-profile-container {
+    padding: 20px 14px 35px;
+  }
+
+  .public-profile-cover {
+    height: 120px;
+  }
+
+  .public-profile-details {
+    padding: 0 18px 22px;
+    display: block;
+  }
+
+  .public-profile-avatar {
+    width: 95px;
+    height: 95px;
+    min-width: 95px;
+    margin-top: -42px;
+  }
+
+  .public-profile-info {
+    padding-top: 12px;
+  }
+
+  .public-profile-info h1 {
+    font-size: 22px;
+  }
+
+  .public-profile-meta {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .public-post-card {
+    padding: 15px;
+  }
+}

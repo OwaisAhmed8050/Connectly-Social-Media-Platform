@@ -1,0 +1,478 @@
+/* =====================================
+   FRIENDS PAGE  ·  Neo / futuristic
+   Uses the theme tokens from dashboard.css
+   (light + dark handled by the tokens)
+===================================== */
+
+.friends-main {
+  /* local accent palette (rgb triplets so we can set alpha) */
+  --neo-violet: 139, 92, 246;
+  --neo-cyan: 34, 211, 238;
+  --neo-pink: 232, 121, 249;
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  animation: friends-rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* ambient glow behind the whole page */
+.friends-main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(620px 380px at 92% 0%, rgba(var(--neo-violet), 0.2), transparent 70%),
+    radial-gradient(520px 360px at 0% 50%, rgba(var(--neo-cyan), 0.1), transparent 70%),
+    radial-gradient(520px 320px at 75% 100%, rgba(var(--neo-pink), 0.1), transparent 70%);
+}
+
+.friends-heading {
+  margin-bottom: 28px;
+}
+
+.friends-heading h1 {
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+  color: var(--ink);
+  background: linear-gradient(90deg, var(--ink) 20%, var(--accent-ink) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.friends-heading p {
+  color: var(--ink-3);
+}
+
+/* =====================================
+   SEARCH  (full width)
+===================================== */
+
+.friends-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 10px 10px 10px 22px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  margin-bottom: 26px;
+  box-shadow: var(--card-shadow);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.friends-search:focus-within {
+  border-color: var(--accent);
+  box-shadow: var(--ring), 0 0 40px -8px rgba(var(--neo-violet), 0.6);
+}
+
+.friends-search svg {
+  color: var(--accent-ink);
+  flex-shrink: 0;
+}
+
+.friends-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 0;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  font-family: inherit;
+  background: transparent;
+  color: var(--ink);
+}
+
+.friends-search input::placeholder {
+  color: var(--ink-3);
+}
+
+.friends-search button,
+.friend-primary-button {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 14px;
+  background: var(--accent-grad);
+  color: var(--on-accent);
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: box-shadow 0.25s ease, transform 0.2s ease, filter 0.2s ease;
+}
+
+.friends-search button::after,
+.friend-primary-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.35) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 0.7s ease;
+  pointer-events: none;
+}
+
+.friends-search button:hover:not(:disabled),
+.friend-primary-button:hover {
+  box-shadow: var(--glow-strong), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transform: translateY(-1px);
+  filter: brightness(1.07);
+}
+
+.friends-search button:hover:not(:disabled)::after,
+.friend-primary-button:hover::after {
+  transform: translateX(120%);
+}
+
+.friends-search button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   TABS  (segmented control)
+===================================== */
+
+.friends-tabs {
+  display: flex;
+  gap: 6px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 6px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--card-shadow);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.friends-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.friends-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  background: transparent;
+  border: none;
+  border-radius: 13px;
+  color: var(--ink-3);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease, box-shadow 0.25s ease;
+}
+
+.friends-tabs button:hover {
+  color: var(--accent-ink);
+  background: var(--tint);
+}
+
+.friends-tabs button.active {
+  color: var(--on-accent);
+  background: var(--accent-grad);
+  box-shadow: var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  font-weight: 700;
+}
+
+/* =====================================
+   SECTIONS + LIST  (responsive grid)
+===================================== */
+
+.friends-section {
+  margin-top: 30px;
+}
+
+.friends-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+
+.friends-section h2::before {
+  content: "";
+  width: 4px;
+  height: 22px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, rgb(var(--neo-cyan)), rgb(var(--neo-violet)));
+  box-shadow: 0 0 14px rgba(var(--neo-cyan), 0.7);
+}
+
+.friends-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+/* =====================================
+   FRIEND CARD
+===================================== */
+
+.friend-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  background:
+    radial-gradient(300px 140px at 100% 0%, rgba(var(--neo-violet), 0.1), transparent 70%),
+    var(--glass);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  animation: friends-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.friend-card:nth-child(2) { animation-delay: 0.05s; }
+.friend-card:nth-child(3) { animation-delay: 0.1s; }
+.friend-card:nth-child(4) { animation-delay: 0.15s; }
+.friend-card:nth-child(5) { animation-delay: 0.2s; }
+.friend-card:nth-child(6) { animation-delay: 0.25s; }
+.friend-card:nth-child(n + 7) { animation-delay: 0.3s; }
+
+/* neon gradient hairline, revealed on hover */
+.friend-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: linear-gradient(
+    135deg,
+    rgba(var(--neo-violet), 0.95),
+    rgba(var(--neo-cyan), 0.6) 45%,
+    transparent 70%,
+    rgba(var(--neo-pink), 0.7)
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+
+.friend-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--line-strong);
+  box-shadow: var(--card-shadow-hover), 0 20px 50px -24px rgba(var(--neo-violet), 0.6);
+}
+
+.friend-card:hover::before {
+  opacity: 1;
+}
+
+.friend-avatar {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--accent-grad);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  font-weight: 700;
+  box-shadow:
+    0 0 0 2px var(--solid),
+    0 0 0 4px rgba(var(--neo-violet), 0.45),
+    0 8px 22px -4px rgba(var(--neo-violet), 0.6);
+  transition: box-shadow 0.3s ease;
+}
+
+.friend-card:hover .friend-avatar {
+  box-shadow:
+    0 0 0 2px var(--solid),
+    0 0 0 4px rgba(var(--neo-cyan), 0.7),
+    0 8px 26px -2px rgba(var(--neo-cyan), 0.55);
+}
+
+.friend-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.friend-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.friend-details h3 {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0 0 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.friend-details span {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.friend-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.friend-remove-button,
+.friend-disabled-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--tint);
+  color: var(--accent-ink);
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.friend-remove-button:hover {
+  background: rgba(244, 63, 94, 0.12);
+  border-color: rgba(244, 63, 94, 0.55);
+  color: #fb7185;
+  box-shadow: 0 0 22px -8px rgba(244, 63, 94, 0.7);
+}
+
+.friend-disabled-button {
+  cursor: default;
+  opacity: 0.7;
+}
+
+/* =====================================
+   EMPTY + MESSAGE
+===================================== */
+
+.friends-empty {
+  padding: 56px 20px;
+  text-align: center;
+  color: var(--ink-3);
+  background:
+    radial-gradient(420px 180px at 50% 0%, rgba(var(--neo-violet), 0.12), transparent 70%),
+    var(--glass);
+  border: 1px dashed var(--line-strong);
+  border-radius: 20px;
+}
+
+.friends-message {
+  margin: 16px 0;
+  padding: 13px 18px;
+  border-radius: 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--tint);
+  color: var(--accent-ink);
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 0 28px -12px rgba(var(--neo-violet), 0.7);
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes friends-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .friends-main,
+  .friend-card {
+    animation: none;
+  }
+
+  .friend-card:hover {
+    transform: none;
+  }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+  .friends-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .friend-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .friend-actions {
+    width: 100%;
+    padding-left: 70px;
+  }
+
+  .friends-search {
+    gap: 8px;
+    padding-left: 16px;
+  }
+
+  .friends-search button {
+    padding: 12px;
+  }
+
+  .friends-tabs {
+    width: 100%;
+  }
+}
