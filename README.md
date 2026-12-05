@@ -68,7 +68,8 @@
 
 | 🔔 Notifications | 👤 Profile |
 |:---:|:---:|
-| 
+| <img width="1831" height="967" alt="Screenshot 2026-12-05 182304" src="https://github.com/user-attachments/assets/f05a3ef1-f8f6-4962-97e5-f375dbaa482c" />
+
  |
 | Friend requests, comments and likes | Your banner, bio and posts |
 
