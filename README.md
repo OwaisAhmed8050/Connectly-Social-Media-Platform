@@ -54,19 +54,21 @@
 
 | 🏠 Home Feed | 👥 Friends |
 |:---:|:---:|
-| <img width="1842" height="978" alt="Screenshot 2026-12-05 182223" src="https://github.com/user-attachments/assets/f1e9e024-2572-4fe3-9a1a-fec47e033d54" />
+|<img width="1836" height="963" alt="Screenshot 2026-12-04 202616" src="https://github.com/user-attachments/assets/ad231637-5a9f-4125-ad0d-1d9f11bf11f7" />
+
 |
 | Create posts, filter the feed, save posts | Search people, manage friends, requests and sent invites |
 
 | 🔍 Search | 💬 Messages |
 |:---:|:---:|
-| <img width="1832" height="978" alt="Screenshot 2026-12-05 182246" src="https://github.com/user-attachments/assets/5319a1c5-5acb-4408-906f-8c13274dc37c" />
+| <img width="1847" height="972" alt="Screenshot 2026-12-05 182201" src="https://github.com/user-attachments/assets/e8f2b503-87f6-4513-a221-362f20c4ceee" />
+
 |
 | Find people and posts from one place | Private one-to-one chats with your friends |
 
 | 🔔 Notifications | 👤 Profile |
 |:---:|:---:|
-| <img width="1832" height="973" alt="Screenshot 2026-12-05 182323" src="https://github.com/user-attachments/assets/81f92ec5-7191-4e30-922d-9fa888bcd73a" />
+| 
  |
 | Friend requests, comments and likes | Your banner, bio and posts |
 
