@@ -29,7 +29,8 @@
 
 <div align="center">
 
-<img src="screenshots/home.png" alt="Connectly home feed" width="94%"/>
+<img width="1836" height="970" alt="Screenshot 2026-12-04 202546" src="https://github.com/user-attachments/assets/5684dd2d-ac88-42ec-8d62-2b2a3c95a0fc" />
+
 
 <sub>The Connectly home feed with its glass interface and neon purple theme.</sub>
 
@@ -53,22 +54,26 @@
 
 | 🏠 Home Feed | 👥 Friends |
 |:---:|:---:|
-| <img src="screenshots/home.png" alt="Home feed" width="100%"/> | <img src="screenshots/friends.png" alt="Friends" width="100%"/> |
+| <img width="1842" height="978" alt="Screenshot 2026-12-05 182223" src="https://github.com/user-attachments/assets/f1e9e024-2572-4fe3-9a1a-fec47e033d54" />
+|
 | Create posts, filter the feed, save posts | Search people, manage friends, requests and sent invites |
 
 | 🔍 Search | 💬 Messages |
 |:---:|:---:|
-| <img src="screenshots/search.png" alt="Search" width="100%"/> | <img src="screenshots/messages.png" alt="Messages" width="100%"/> |
+| <img width="1832" height="978" alt="Screenshot 2026-12-05 182246" src="https://github.com/user-attachments/assets/5319a1c5-5acb-4408-906f-8c13274dc37c" />
+|
 | Find people and posts from one place | Private one-to-one chats with your friends |
 
 | 🔔 Notifications | 👤 Profile |
 |:---:|:---:|
-| <img src="screenshots/notifications.png" alt="Notifications" width="100%"/> | <img src="screenshots/profile.png" alt="Profile" width="100%"/> |
+| <img width="1832" height="973" alt="Screenshot 2026-12-05 182323" src="https://github.com/user-attachments/assets/81f92ec5-7191-4e30-922d-9fa888bcd73a" />
+ |
 | Friend requests, comments and likes | Your banner, bio and posts |
 
 | ⚙️ Settings | 🌙 Dark Theme |
 |:---:|:---:|
-| <img src="screenshots/settings.png" alt="Settings" width="100%"/> | <img src="screenshots/friends-dark.png" alt="Dark theme" width="100%"/> |
+| <img width="1830" height="976" alt="Screenshot 2026-12-05 182348" src="https://github.com/user-attachments/assets/fcc0d019-061b-434a-9256-874c8b41bc49" />
+|
 | Appearance and account information | The same interface in dark mode |
 
 </div>
