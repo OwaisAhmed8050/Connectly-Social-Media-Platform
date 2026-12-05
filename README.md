@@ -217,16 +217,7 @@ cd connectly
 npm install
 ```
 
-### Environment Variables
 
-Create a `.env` file in the project root with your Supabase project details:
-
-```env
-VITE_SUPABASE_URL=your-supabase-project-url
-VITE_SUPABASE_ANON_KEY=your-supabase-anon-key
-```
-
-> Never commit your `.env` file. Make sure it is listed in `.gitignore`.
 
 ### Run the App
 
