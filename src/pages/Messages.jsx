@@ -12,7 +12,7 @@ import Sidebar from "../components/layout/Sidebar.jsx";
 import Navbar from "../components/layout/Navbar.jsx";
 import { supabase } from "../services/supabase.js";
 import { useAuth } from "../context/useAuth.js";
-import "../styles/messages.css";
+import "../styles/Messages.css";
 
 function Messages() {
   const { user } = useAuth();
