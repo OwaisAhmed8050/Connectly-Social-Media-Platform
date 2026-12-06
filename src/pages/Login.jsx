@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Eye, EyeOff, Users } from "lucide-react";
 import { supabase } from "../services/supabase";
+import AuthAlert from "../components/AuthAlert.jsx";
 import "../styles/auth.css";
 
 function Login() {
@@ -10,6 +11,7 @@ function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
+  const [authAlert, setAuthAlert] = useState(null);
 
   const navigate = useNavigate();
 
@@ -27,7 +29,10 @@ function Login() {
       });
 
       if (error) {
-        alert(error.message);
+        setAuthAlert({
+          title: "Unable to log in",
+          message: error.message,
+        });
         return;
       }
 
@@ -36,7 +41,10 @@ function Login() {
       }
     } catch (error) {
       console.error("Login error:", error);
-      alert("Unable to log in. Please try again.");
+      setAuthAlert({
+        title: "Unable to log in",
+        message: "Please try again.",
+      });
     } finally {
       setLoading(false);
     }
@@ -112,6 +120,14 @@ function Login() {
           </p>
         </div>
       </div>
+
+      {authAlert && (
+        <AuthAlert
+          title={authAlert.title}
+          message={authAlert.message}
+          onClose={() => setAuthAlert(null)}
+        />
+      )}
     </div>
   );
 }

@@ -3,11 +3,13 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Users, Eye, EyeOff } from "lucide-react";
 import { supabase } from "../services/supabase";
+import AuthAlert from "../components/AuthAlert.jsx";
 import "../styles/auth.css";
 
 function Register() {
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [alert, setAlert] = useState(null);
 
   const [formData, setFormData] = useState({
     name: "",
@@ -28,7 +30,10 @@ function Register() {
     e.preventDefault();
 
     if (formData.password.length < 6) {
-      alert("Password must contain at least 6 characters");
+      setAlert({
+        title: "Check your password",
+        message: "Password must contain at least 6 characters.",
+      });
       return;
     }
 
@@ -47,15 +52,28 @@ function Register() {
     setLoading(false);
 
     if (error) {
-      alert(error.message);
+      setAlert({
+        title: "Unable to create account",
+        message: error.message,
+      });
       return;
     }
 
-    alert(
-      "Registration successful! Check your email if confirmation is required."
-    );
+    setAlert({
+      title: "Registration successful",
+      message:
+        "Check your email if confirmation is required.",
+      redirect: true,
+    });
+  };
 
-    navigate("/login");
+  const closeAlert = () => {
+    const shouldRedirect = alert?.redirect;
+    setAlert(null);
+
+    if (shouldRedirect) {
+      navigate("/login");
+    }
   };
 
   return (
@@ -142,6 +160,14 @@ function Register() {
           </p>
         </div>
       </div>
+
+      {alert && (
+        <AuthAlert
+          title={alert.title}
+          message={alert.message}
+          onClose={closeAlert}
+        />
+      )}
     </div>
   );
 }

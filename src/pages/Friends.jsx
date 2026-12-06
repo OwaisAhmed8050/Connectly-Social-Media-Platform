@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 
 import { supabase } from "../services/supabase.js";
+import { ensureProfileName } from "../services/profileService.js";
 import { useAuth } from "../context/useAuth.js";
 import Sidebar from "../components/layout/Sidebar.jsx";
 import Navbar from "../components/layout/Navbar.jsx";
@@ -175,6 +176,14 @@ function Friends() {
 
   const sendRequest = async (recipientId) => {
     setMessage("");
+
+    try {
+      await ensureProfileName(user);
+    } catch (error) {
+      console.error("Profile initialization error:", error.message);
+      setMessage("Unable to prepare your profile for a friend request.");
+      return;
+    }
 
     const { error } = await supabase
       .from("friend_requests")
@@ -455,7 +464,7 @@ function Friends() {
                       No pending friend requests.
                     </p>
                   ) : (
-                    <div className="friends-list">
+                    <div className="friends-list friends-request-list">
                       {requests.map((request) =>
                         renderProfile(
                           {

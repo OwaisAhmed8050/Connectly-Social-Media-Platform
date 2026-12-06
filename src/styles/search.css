@@ -25,6 +25,11 @@
   color: #8054d6;
 }
 
+.search-form:focus-within {
+  border-color: #a276ff;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.16);
+}
+
 .search-form input {
   flex: 1;
   min-width: 0;
@@ -32,6 +37,13 @@
   outline: none;
   font-size: 15px;
   background: transparent;
+}
+
+.search-form input:focus,
+.search-form input:focus-visible {
+  border: none;
+  outline: none;
+  box-shadow: none;
 }
 
 .search-form button {

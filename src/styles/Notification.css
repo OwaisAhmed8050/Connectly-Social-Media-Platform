@@ -162,6 +162,66 @@
   margin: 0;
 }
 
+body.dark-theme .notifications-header h1,
+body.dark-theme .notification-content strong,
+body.dark-theme .empty-notifications h3 {
+  color: #ffffff;
+}
+
+body.dark-theme .notifications-header p,
+body.dark-theme .notifications-status,
+body.dark-theme .notification-content p,
+body.dark-theme .notification-content span,
+body.dark-theme .empty-notifications,
+body.dark-theme .empty-notifications p {
+  color: #c2b9d3;
+}
+
+body.dark-theme .mark-all-button {
+  background: #302044;
+  color: #d3baff;
+}
+
+body.dark-theme .mark-all-button:hover {
+  background: #3c2a52;
+}
+
+body.dark-theme .notification-card {
+  background: #1b1628;
+  border-color: #382650;
+}
+
+body.dark-theme .notification-card.unread {
+  background: #241a37;
+  border-color: #6646a0;
+}
+
+body.dark-theme .notification-post-link:hover p {
+  color: #c5aaff;
+}
+
+body.dark-theme .notification-content span {
+  color: #a99bc4;
+}
+
+body.dark-theme .notification-type-icon,
+body.dark-theme .notification-avatar {
+  color: #b99aff;
+}
+
+body.dark-theme .mark-read-button {
+  color: #c5aaff;
+}
+
+body.dark-theme .empty-notifications {
+  background: #1b1628;
+  border-color: #382650;
+}
+
+body.dark-theme .empty-notifications svg {
+  color: #b99aff;
+}
+
 @media (max-width: 600px) {
   .notifications-header {
     align-items: flex-start;

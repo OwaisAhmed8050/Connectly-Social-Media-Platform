@@ -12,7 +12,7 @@ import Sidebar from "../components/layout/Sidebar.jsx";
 import Navbar from "../components/layout/Navbar.jsx";
 import { supabase } from "../services/supabase.js";
 import { useAuth } from "../context/useAuth.js";
-import "../styles/Messages.css";
+import "../styles/messages.css";
 
 function Messages() {
   const { user } = useAuth();
@@ -655,7 +655,15 @@ function Messages() {
                                 : "their-message"
                             }`}
                           >
-                            <p>{message.content}</p>
+                            <p
+                              style={
+                                message.sender_id === user.id
+                                  ? { color: "#ffffff" }
+                                  : undefined
+                              }
+                            >
+                              {message.content}
+                            </p>
 
                             <span className="message-time">
                               {formatMessageTime(message.created_at)}

@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 
 import { supabase } from "../services/supabase.js";
+import { ensureProfileName } from "../services/profileService.js";
 import { useAuth } from "../context/AuthContext.jsx";
 import "../styles/user-profile.css";
 
@@ -178,6 +179,8 @@ function UserProfile() {
 
     try {
       if (action === "add") {
+        await ensureProfileName(user);
+
         const { error } = await supabase
           .from("friend_requests")
           .insert({

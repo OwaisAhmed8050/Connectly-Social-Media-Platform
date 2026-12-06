@@ -343,6 +343,14 @@
   border-bottom-left-radius: 3px;
 }
 
+.dashboard-main .chat-messages .message-bubble.my-message p {
+  color: #ffffff;
+}
+
+.message-bubble.their-message p {
+  color: #302b43;
+}
+
 .message-read-icon {
   color: #e4d8ff;
 }
@@ -593,6 +601,10 @@ body.dark-theme .chat-count {
 
 body.dark-theme .their-message {
   background: #302640;
+  color: #ffffff;
+}
+
+body.dark-theme .message-bubble.their-message p {
   color: #ffffff;
 }
 

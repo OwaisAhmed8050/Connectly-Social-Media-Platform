@@ -7,6 +7,7 @@ import {
 } from "react";
 
 import { supabase } from "../services/supabase.js";
+import { ensureProfileName } from "../services/profileService.js";
 
 const AuthContext = createContext(null);
 
@@ -91,6 +92,22 @@ export function AuthProvider({ children }) {
       subscription.unsubscribe();
     };
   }, []);
+
+  useEffect(() => {
+    if (!user) return;
+
+    let active = true;
+
+    ensureProfileName(user).catch((error) => {
+      if (active) {
+        console.error("Profile initialization error:", error.message);
+      }
+    });
+
+    return () => {
+      active = false;
+    };
+  }, [user]);
 
   const value = useMemo(() => ({ user, loading }), [user, loading]);
 
