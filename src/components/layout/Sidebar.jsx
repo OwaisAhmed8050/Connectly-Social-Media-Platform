@@ -139,6 +139,8 @@ function Sidebar() {
             <NavLink
               key={item.name}
               to={item.path}
+              aria-label={item.name}
+              title={item.name}
               className={({ isActive }) =>
                 isActive
                   ? "sidebar-link active"
@@ -150,7 +152,7 @@ function Sidebar() {
               <span>{item.name}</span>
 
               {item.badge > 0 && (
-                <span className="notification-badge">
+                <span className="sidebar-notification-badge">
                   {item.badge > 99 ? "99+" : item.badge}
                 </span>
               )}
