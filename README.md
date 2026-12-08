@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=230&section=header&text=CONNECTLY&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Connect%20%E2%80%A2%20Share%20%E2%80%A2%20Communicate&descAlignY=60&descSize=20" alt="Connectly banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=240&section=header&text=CONNECTLY&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Connect%20%E2%80%A2%20Share%20%E2%80%A2%20Communicate&descAlignY=60&descSize=20" alt="Connectly banner" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1200&color=00F5FF&center=true&vCenter=true&width=640&lines=Where+Connections+Become+Experiences;Share+moments.+Start+conversations.;Glass+UI.+Light+%26+Dark+themes." alt="Typing animation" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1200&color=00F5FF&center=true&vCenter=true&width=700&lines=Where+Connections+Become+Experiences;Share+moments.+Start+conversations.;Glass+UI+%E2%80%A2+Light+%26+Dark+themes+%E2%80%A2+Realtime+alerts" alt="Typing animation" />
 
-<br/>
+<br/><br/>
 
 ![React](https://img.shields.io/badge/React-0b0f1a?style=for-the-badge&logo=react&logoColor=00F5FF)
 ![Vite](https://img.shields.io/badge/Vite-0b0f1a?style=for-the-badge&logo=vite&logoColor=B388FF)
@@ -14,33 +12,33 @@
 ![React Router](https://img.shields.io/badge/React_Router-0b0f1a?style=for-the-badge&logo=reactrouter&logoColor=F44250)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0b0f1a?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![CSS3](https://img.shields.io/badge/CSS3-0b0f1a?style=for-the-badge&logo=css3&logoColor=00F5FF)
-![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-0b0f1a?style=for-the-badge&logo=vercel&logoColor=white)
-
-![Status](https://img.shields.io/badge/Status-Live-0b0f1a?style=flat-square&labelColor=0b0f1a&color=39FF14)
-![Responsive](https://img.shields.io/badge/Responsive-Desktop_%7C_Tablet_%7C_Mobile-0b0f1a?style=flat-square&labelColor=0b0f1a&color=B388FF)
-![Themes](https://img.shields.io/badge/Themes-Light_%7C_Dark-0b0f1a?style=flat-square&labelColor=0b0f1a&color=7c3aed)
+![Vercel](https://img.shields.io/badge/Vercel-0b0f1a?style=for-the-badge&logo=vercel&logoColor=white)
 
 <br/>
 
-### 🚀 **[ Launch Connectly ](https://connectly-owais.vercel.app/)**
+[![Launch Connectly](https://img.shields.io/badge/%E2%96%B6%20%20LAUNCH%20CONNECTLY-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b0f1a)](https://connectly-owais.vercel.app/)
 
-<sub>`connectly-owais.vercel.app`</sub>
-
-<br/>
-
-**[ Live Demo ](https://connectly-owais.vercel.app/)** &nbsp;•&nbsp; **[ Features ](#-core-features)** &nbsp;•&nbsp; **[ Screenshots ](#-screenshots)** &nbsp;•&nbsp; **[ Getting Started ](#-getting-started)** &nbsp;•&nbsp; **[ Roadmap ](#-roadmap)**
+<sub>**[connectly-owais.vercel.app](https://connectly-owais.vercel.app/)**</sub>
 
 </div>
 
----
+<br/>
+
+```text
+╭──────────────────────────────────────────────────╮
+│  CONNECTLY  //  SOCIAL MEDIA PLATFORM            │
+├──────────────────────────────────────────────────┤
+│  STATUS     ●  LIVE ON VERCEL                    │
+│  FRONTEND   ›  React.js · Vite · React Router    │
+│  BACKEND    ›  Supabase  (Auth · DB · Realtime)  │
+│  THEMES     ›  Light · Dark                      │
+│  LAYOUT     ›  Desktop · Tablet · Mobile         │
+╰──────────────────────────────────────────────────╯
+```
 
 <div align="center">
 
-<a href="https://connectly-owais.vercel.app/">
-  <img src="screenshots/home.png" alt="Connectly home feed" width="94%"/>
-</a>
-
-<sub>The Connectly home feed with its glass interface and neon purple theme. Click the image to open the live app.</sub>
+<img src="https://github.com/user-attachments/assets/9e210e45-6ea9-4acd-b248-16556fb067da" alt="Connectly home feed" width="95%"/>
 
 </div>
 
@@ -48,44 +46,34 @@
 
 ## ◈ Overview
 
-**Connectly** is a responsive social media platform built with **React.js** and **Supabase**. Users can create profiles, find and add friends, share posts, like, comment and bookmark, chat privately, and get live notifications, all inside a futuristic purple glass interface with **light and dark themes**.
+**Connectly** is a responsive social media platform built with **React.js** and **Supabase**. Create a profile, find and add friends, share posts, like, comment and bookmark, chat privately, and get live notifications, all inside a futuristic purple glass interface with **light and dark themes**.
 
 > *A modern digital space for meaningful connections, shared moments, and real-time conversations.*
 
-**🌐 Live:** [connectly-owais.vercel.app](https://connectly-owais.vercel.app/)
-
 ---
 
-## ◈ Screenshots
+## ◈ Interface Preview
 
 <div align="center">
 
 | 🏠 Home Feed | 👥 Friends |
 |:---:|:---:|
-| <img width="1836" height="963" alt="Screenshot 2026-12-04 202616" src="https://github.com/user-attachments/assets/9e210e45-6ea9-4acd-b248-16556fb067da" />
- | <img width="1842" height="978" alt="Screenshot 2026-12-05 182223" src="https://github.com/user-attachments/assets/16e14053-649f-4b30-a8c5-aeabadcb9b2c" />
-|
+| <img src="https://github.com/user-attachments/assets/9e210e45-6ea9-4acd-b248-16556fb067da" alt="Home feed" width="100%"/> | <img src="https://github.com/user-attachments/assets/16e14053-649f-4b30-a8c5-aeabadcb9b2c" alt="Friends" width="100%"/> |
 | Create posts, filter the feed, save posts | Search people, manage friends, requests and sent invites |
 
 | 🔍 Search | 💬 Messages |
 |:---:|:---:|
-| <img width="1847" height="972" alt="Screenshot 2026-12-05 182201" src="https://github.com/user-attachments/assets/bc7669d3-d0e9-4fc4-aa21-fb8860d012bd" />
- | <img width="1887" height="926" alt="image" src="https://github.com/user-attachments/assets/ca05515c-f19d-4db9-b322-39aa88d5bc53" />
- |
+| <img src="https://github.com/user-attachments/assets/bc7669d3-d0e9-4fc4-aa21-fb8860d012bd" alt="Search" width="100%"/> | <img src="https://github.com/user-attachments/assets/ca05515c-f19d-4db9-b322-39aa88d5bc53" alt="Messages" width="100%"/> |
 | Find people and posts from one place | Private one-to-one chats with your friends |
 
 | 🔔 Notifications | 👤 Profile |
 |:---:|:---:|
-| <img width="1831" height="967" alt="Screenshot 2026-12-05 182304" src="https://github.com/user-attachments/assets/8e83afc5-486c-4032-a56b-934040a80157" />
-|<img width="1832" height="973" alt="Screenshot 2026-12-05 182323" src="https://github.com/user-attachments/assets/0d26728e-51da-444d-a7a9-5e4e971502d0" />
-|
+| <img src="https://github.com/user-attachments/assets/8e83afc5-486c-4032-a56b-934040a80157" alt="Notifications" width="100%"/> | <img src="https://github.com/user-attachments/assets/0d26728e-51da-444d-a7a9-5e4e971502d0" alt="Profile" width="100%"/> |
 | Friend requests, comments and likes | Your banner, bio and posts |
 
 | ⚙️ Settings | 🌙 Dark Theme |
 |:---:|:---:|
-| <img width="1830" height="976" alt="Screenshot 2026-12-05 182348" src="https://github.com/user-attachments/assets/5b4ab6b4-fd9f-4afd-8237-58290e3b5263" />
-|<img width="1891" height="931" alt="image" src="https://github.com/user-attachments/assets/b46c030f-26dd-471d-b96f-38697b69d742" />
- |
+| <img src="https://github.com/user-attachments/assets/5b4ab6b4-fd9f-4afd-8237-58290e3b5263" alt="Settings" width="100%"/> | <img src="https://github.com/user-attachments/assets/b46c030f-26dd-471d-b96f-38697b69d742" alt="Dark theme" width="100%"/> |
 | Appearance and account information | The same interface in dark mode |
 
 </div>
@@ -96,51 +84,55 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🔐 Accounts & Profiles
-- **Authentication**: secure registration and login
-- **Profiles**: banner, avatar, bio and your own posts
-- **Settings**: theme switch, full name and username
+### 🔐 Accounts
+- Secure registration and login
+- Profiles with banner, avatar and bio
+- Settings for theme, name and username
 
 ### 📝 Posts
-- **Create posts** with text (up to 5000 characters) and photos
-- **Edit and delete** your own posts
-- **Feed filters**: All Posts, Friends, My Posts
-- **Bookmarks**: save posts and view them in Saved Posts
-
-### 🔍 Discovery
-- **Global search** from the navbar (press `/` to jump to it)
-- **Search page** with All, People and Posts tabs
+- Text posts up to 5000 characters
+- Photo uploads
+- Edit and delete your own posts
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🤝 Social
-- **Likes and comments** on posts
-- **Friends**: search by name or username, send requests, accept, remove
-- **Tabs** for My Friends, Requests and Sent
+- Likes and comments
+- Friend requests: send, accept, remove
+- My Friends, Requests and Sent tabs
 
 ### 💬 Messaging
-- **Private chats** with friends
-- **Chat list** with friend search and message times
+- Private chats with friends
+- Chat list with friend search
 
-### 🔔 Notifications
-- **Live notifications** for friend requests, comments and likes
-- **Unread badge** in the navbar and sidebar
+</td>
+<td width="33%" valign="top">
 
-### 🎨 Experience
-- **Light and dark themes**
-- **Responsive layout** for desktop, tablet and mobile
-- **Skeleton loaders**, toasts and smooth animations
+### 🔔 Alerts
+- Live notifications for requests, comments and likes
+- Unread badge in navbar and sidebar
+
+### 🔍 Discovery
+- Global search (press `/` to jump to it)
+- All, People and Posts tabs
+- Feed filters and bookmarks
 
 </td>
 </tr>
 </table>
 
+<div align="center">
+
+🎨 **Light & Dark themes** &nbsp;•&nbsp; 📱 **Fully responsive** &nbsp;•&nbsp; ✨ **Skeleton loaders, toasts and smooth animations**
+
+</div>
+
 ---
 
-## ◈ Technology Stack
+## ◈ Tech Stack
 
 | Layer | Technology | Purpose |
 |:---|:---|:---|
@@ -170,9 +162,10 @@ flowchart LR
     C -.-> D
 ```
 
----
+<details>
+<summary><b>📂 Project Structure</b></summary>
 
-## ◈ Project Structure
+<br/>
 
 ```text
 connectly/
@@ -196,79 +189,48 @@ connectly/
 │   ├── index.css
 │   └── main.jsx
 │
-├── screenshots/             # README images
 ├── index.html
 ├── package.json
 └── vite.config.js
 ```
 
+</details>
+
 ---
 
 ## ◈ Getting Started
 
-Want to try it first? **[Open the live app](https://connectly-owais.vercel.app/)**. To run Connectly on your own machine:
-
-### Prerequisites
-
-- **Node.js** 18 or higher
-- **npm** (bundled with Node.js)
-- A free **[Supabase](https://supabase.com)** project
-
-### Installation
-
 ```bash
-# 1. Clone the repository
+# Clone the repository
 git clone https://github.com/OwaisAhmed8050/Connectly-Social-Media-Platform.git
 
-# 2. Open the project folder
+# Open the project folder
 cd Connectly-Social-Media-Platform
 
-# 3. Install dependencies
+# Install dependencies
 npm install
-```
 
-
-
-
-### Run the App
-
-```bash
+# Start the development server
 npm run dev
 ```
 
 Open the local URL shown in your terminal (usually `http://localhost:5173`).
 
-### Production Build
-
 ```bash
-npm run build      # Build for production
-npm run preview    # Preview the production build locally
+npm run build      # Production build
+npm run preview    # Preview the production build
 ```
 
 ---
 
-## ◈ Deployment
-
-Connectly is deployed on **[Vercel](https://vercel.com)** at **[connectly-owais.vercel.app](https://connectly-owais.vercel.app/)**.
-
-To deploy your own copy:
-
-1. Import the repository into Vercel (the Vite preset is detected automatically).
-2. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` under **Project Settings → Environment Variables**.
-3. In Supabase, add your Vercel URL under **Authentication → URL Configuration** so login redirects work.
-4. Deploy. Every push to the main branch redeploys automatically.
-
----
-
-## ◈ Project Highlights
+## ◈ Highlights
 
 - ⚛️ Component-based React architecture with reusable UI components
 - ⚡ Realtime notification updates through Supabase
-- 🎨 Custom design system built on CSS variables, so light and dark themes share one set of tokens
+- 🎨 Custom design system on CSS variables, so both themes share one set of tokens
 - 🧊 Glassmorphism interface with glowing purple accents
-- 📐 Responsive layout that adapts the sidebar and navbar for tablet and mobile
-- 🌐 Deployed on Vercel and available online
-- 🗂️ Clean, organized project structure
+- 📐 Sidebar and navbar adapt for tablet and mobile
+- 🌐 Deployed on Vercel
 
 ---
 
@@ -287,40 +249,14 @@ To deploy your own copy:
 
 ---
 
-## ◈ Contributing
-
-Contributions, issues, and feature requests are welcome.
-
-1. Fork the project
-2. Create your branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "Add your feature"`
-4. Push to the branch: `git push origin feature/your-feature`
-5. Open a Pull Request
-
----
-
-## ◈ Author
-
 <div align="center">
 
-### **Owais Ahmed**
-Computer Science Graduate | React.js Developer
-
-[![GitHub](https://img.shields.io/badge/GitHub-0b0f1a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OwaisAhmed8050)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0f1a?style=for-the-badge&logo=linkedin&logoColor=00F5FF)](https://linkedin.com/in/owais-ahmed-083b33313)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0b0f1a?style=for-the-badge&logo=vercel&logoColor=white)](https://connectly-owais.vercel.app/)
-
-</div>
-
----
-
-<div align="center">
+### Owais Ahmed
+Computer Science Graduate &nbsp;|&nbsp; React.js Developer
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=120&section=footer" width="100%" alt="footer"/>
 
 **CONNECTLY**
 *Where Connections Become Experiences.*
-
-⭐ If you like this project, give it a star!
 
 </div>
