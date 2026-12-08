@@ -62,22 +62,30 @@
 
 | 🏠 Home Feed | 👥 Friends |
 |:---:|:---:|
-| <img src="screenshots/home.png" alt="Home feed" width="100%"/> | <img src="screenshots/friends.png" alt="Friends" width="100%"/> |
+| <img width="1836" height="963" alt="Screenshot 2026-12-04 202616" src="https://github.com/user-attachments/assets/9e210e45-6ea9-4acd-b248-16556fb067da" />
+ | <img width="1842" height="978" alt="Screenshot 2026-12-05 182223" src="https://github.com/user-attachments/assets/16e14053-649f-4b30-a8c5-aeabadcb9b2c" />
+|
 | Create posts, filter the feed, save posts | Search people, manage friends, requests and sent invites |
 
 | 🔍 Search | 💬 Messages |
 |:---:|:---:|
-| <img src="screenshots/search.png" alt="Search" width="100%"/> | <img src="screenshots/messages.png" alt="Messages" width="100%"/> |
+| <img width="1847" height="972" alt="Screenshot 2026-12-05 182201" src="https://github.com/user-attachments/assets/bc7669d3-d0e9-4fc4-aa21-fb8860d012bd" />
+ | <img width="1887" height="926" alt="image" src="https://github.com/user-attachments/assets/ca05515c-f19d-4db9-b322-39aa88d5bc53" />
+ |
 | Find people and posts from one place | Private one-to-one chats with your friends |
 
 | 🔔 Notifications | 👤 Profile |
 |:---:|:---:|
-| <img src="screenshots/notifications.png" alt="Notifications" width="100%"/> | <img src="screenshots/profile.png" alt="Profile" width="100%"/> |
+| <img width="1831" height="967" alt="Screenshot 2026-12-05 182304" src="https://github.com/user-attachments/assets/8e83afc5-486c-4032-a56b-934040a80157" />
+|<img width="1832" height="973" alt="Screenshot 2026-12-05 182323" src="https://github.com/user-attachments/assets/0d26728e-51da-444d-a7a9-5e4e971502d0" />
+|
 | Friend requests, comments and likes | Your banner, bio and posts |
 
 | ⚙️ Settings | 🌙 Dark Theme |
 |:---:|:---:|
-| <img src="screenshots/settings.png" alt="Settings" width="100%"/> | <img src="screenshots/friends-dark.png" alt="Dark theme" width="100%"/> |
+| <img width="1830" height="976" alt="Screenshot 2026-12-05 182348" src="https://github.com/user-attachments/assets/5b4ab6b4-fd9f-4afd-8237-58290e3b5263" />
+|<img width="1891" height="931" alt="image" src="https://github.com/user-attachments/assets/b46c030f-26dd-471d-b96f-38697b69d742" />
+ |
 | Appearance and account information | The same interface in dark mode |
 
 </div>
@@ -219,16 +227,8 @@ cd Connectly-Social-Media-Platform
 npm install
 ```
 
-### Environment Variables
 
-Create a `.env` file in the project root with your Supabase project details:
 
-```env
-VITE_SUPABASE_URL=your-supabase-project-url
-VITE_SUPABASE_ANON_KEY=your-supabase-anon-key
-```
-
-> Never commit your `.env` file. Make sure it is listed in `.gitignore`.
 
 ### Run the App
 
